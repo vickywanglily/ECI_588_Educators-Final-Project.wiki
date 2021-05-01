@@ -214,4 +214,4 @@ By comparing and contrasting the extracted topics using the stm, lda, and gamma 
 ## Discussion
 - **Limitations**: As the "findThoughts" function failed in the last section, the concluded themes would need further investigation.  
 - **Implications**: Project-based learning as a student-centered pedagogy has not only received broad attention in different domain areas but also involved wide stakeholders in contributing to its development.
-- **Next Steps for Analysis**: Further studies using survey and interview engaging different participant subjects (e.g., teachers, students, coaches, administrators, principals, parents, etc) are particularly needed to expand our understanding about public opinions toward PBL.   
+- **Next Steps for Analysis**: Further studies using survey and interview engaging different participant subjects (e.g., teachers, students, coaches, administrators, principals, parents, etc) are particularly needed to expand our understanding of public opinions toward PBL.   
